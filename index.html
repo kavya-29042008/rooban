@@ -229,13 +229,13 @@ $('#pw').href='https://wa.me/919488875086?text='+encodeURIComponent('Hello Rooba
 function fig(a){return a.map(x=>`<figure data-s="${IMG[x[0]]}" data-c="${x[1]}"><img src="${IMG[x[0]]}" alt="${x[1]}" loading="lazy"><figcaption>${x[1]}</figcaption></figure>`).join('')}
 // EDIT HERE: write each client's own comment between the quotes after "c:". Leave "" to show the placeholder.
 const CL=[
-{n:"K Kalyanasundaram",p:"Mudukkangulam, Kariyapatti, Virudhunagar",c:""},
-{n:"Rajkumar Kalyanasundaram",p:"Mudukkangulam, Kariyapatti, Virudhunagar",c:""},
-{n:"A Thannammal",p:"Salaimarikulam, Kariyapatti, Virudhunagar",c:""},
-{n:"B Ramya",p:"K Pudur, Madurai",c:""},
-{n:"S Karuppuraja",p:"A. Mukkulam, Thiruchuli, Virudhunagar",c:""},
-{n:"V Senthilkumar",p:"Salaimarikulam, Kariyapatti, Virudhunagar",c:""},
-{n:"K Rajapriya",p:"Narikkudi, Virudhunagar",c:""}];
+{n:"K Kalyanasundaram",p:"Mudukkangulam, Kariyapatti, Virudhunagar",c:"P. Rooban Raj provided excellent guidance in choosing the right LIC policy. He explained everything clearly and patiently. Very happy with his service!"},
+{n:"Rajkumar Kalyanasundaram",p:"Mudukkangulam, Kariyapatti, Virudhunagar",c:"Really appreciate Rooban Raj's friendly approach and professional service. He answered all my questions and helped me understand the policy benefits."},
+{n:"A Thannammal",p:"Salaimarikulam, Kariyapatti, Virudhunagar",c:"P. Rooban Raj is a very helpful and knowledgeable LIC advisor. His guidance made my insurance planning much easier. Highly recommended!"},
+{n:"B Ramya",p:"K Pudur, Madurai",c:"Excellent customer support! Rooban Raj guided me through the entire policy process and made everything simple and comfortable."},
+{n:"S Karuppuraja",p:"A. Mukkulam, Thiruchuli, Virudhunagar",c:"I am impressed with the way P. Rooban Raj explains LIC plans and their benefits. He takes time to understand customer needs before suggesting a suitable plan."},
+{n:"V Senthilkumar",p:"Salaimarikulam, Kariyapatti, Virudhunagar",c:"Rooban Raj provides good support even after purchasing the policy. His reminders and assistance with policy-related queries are really helpful."},
+{n:"K Rajapriya",p:"Narikkudi, Virudhunagar",c:"Very good experience with P. Rooban Raj. His dedication, patience and customer-friendly service make him a reliable LIC advisor. Thank you for your support!"}];
 $('#ts').innerHTML=CL.map(x=>`<article class="tcard"><div class="av" aria-hidden="true">${x.n.trim().split(' ').pop()[0]}</div><h3>${x.n}</h3><p class="pl">${x.p}</p><blockquote${x.c?'':' class="ph0"'}>${x.c?'“'+x.c+'”':'Client comment will appear here.'}</blockquote></article>`).join('');
 $('#tg').innerHTML=fig(T);$('#eg').innerHTML=fig(E);
 document.addEventListener('click',e=>{const f=e.target.closest('figure');if(f){li.src=f.dataset.s;li.alt=lc.textContent=f.dataset.c;lb.showModal()}});
